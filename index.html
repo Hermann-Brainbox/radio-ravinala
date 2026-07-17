@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radio Ravinala — La voix de vos régions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.reveal{opacity:1 !important; transform:none !important;}</style></noscript>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="nav-inner">
+    <a href="#accueil" class="logo">
+      <img src="images/radio-ravinala-logo.jpg" alt="Radio Ravinala Manakara" class="logo-mark">
+      <span class="logo-text"><b>RADIO</b>RAVINALA</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#accueil" class="active">Accueil</a>
+      <a href="#antennes">Nos Antennes</a>
+      <a href="#apropos">À propos</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button type="button" class="live-player-btn" id="livePlayerBtn" aria-pressed="false">
+      <span class="live-player-icon" aria-hidden="true">
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7L8 5Z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" hidden><path d="M7 5h4v14H7V5Zm6 0h4v14h-4V5Z"/></svg>
+      </span>
+      <span class="live-player-text">
+        <span class="live-player-dot" aria-hidden="true"></span>
+        Écouter en direct
+      </span>
+    </button>
+    <button class="burger" id="burgerBtn" aria-label="Ouvrir le menu">☰</button>
+  </div>
+</header>
+
+<audio id="liveAudio" preload="none"></audio>
+
+<section class="hero" id="accueil">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> En direct sur 6 fréquences</div>
+      <h1>RADIO RAVINALA</h1>
+      <h2>" Lonoky samby ho tsara "</h2>
+      <p class="sub">Radio Ravinala relie les villes et villages malgaches à l'information, la musique et aux petites annonces locales — sans jamais perdre son accent régional.</p>
+      <div class="hero-ctas">
+        <a href="#annonce" class="cta-btn open-annonce-modal">Déposer une annonce</a>
+        <a href="#antennes" class="btn-ghost">Voir nos antennes</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="antennes" id="antennes">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="color:var(--forest);">Nos fréquences</div>
+      <h2>Six antennes, une seule voix</h2>
+      <p>Chaque ville a son animateur, son accent et son actualité — toutes reliées au même réseau Radio Ravinala.</p>
+    </div>
+    <div class="antennes-grid">
+      <div class="antenna-card reveal">
+        <img class="antenna-photo" src="images/antennes/manakara.jpg" alt="Bureau de Radio Ravinala à Manakara">
+       
+        <div class="antenna-top">
+          <h3>Manakara</h3>
+          <div class="live-tag"><span class="dot"></span> En direct</div>
+        </div>
+        
+        <div class="freq-row">
+          <div class="freq-big">94.6 FM</div>
+          <details class="antenna-contact">
+            <summary>Contactez-nous</summary>
+            <div class="antenna-contact-body">
+              <a href="tel:+261340000001"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> +261 34 00 000 01</a>
+              <a href="https://wa.me/261340000001" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> WhatsApp</a>
+              <a href="mailto:manakara@radioravinala.mg"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4.5 6.5 12 13l7.5-6.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> manakara@radioravinala.mg</a>
+              <span><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg> Siège central — Manakara</span>
+              <a href="https://facebook.com/RadioRavinalaManakara" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><circle cx="6" cy="12" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="5.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="18.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.8 16 6.3M8 13.2l8 4.5" stroke="currentColor" stroke-width="1.6"/></svg> facebook.com/RadioRavinalaManakara</a>
+            </div>
+          </details>
+        </div>
+        <p>L'antenne historique du réseau, au cœur de la côte Est.</p>
+      </div>
+      <div class="antenna-card reveal">
+        <img class="antenna-photo" src="images/antennes/farafangana.jpg" alt="Bureau de Radio Ravinala à Farafangana">
+        
+        <div class="antenna-top">
+          <h3>Farafangana</h3>
+          <div class="live-tag"><span class="dot"></span> En direct</div>
+        </div>
+        
+        <div class="freq-row">
+          <div class="freq-big">97.6 FM</div>
+          <details class="antenna-contact">
+            <summary>Contactez-nous</summary>
+            <div class="antenna-contact-body">
+              <a href="tel:+261340000002"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> +261 34 00 000 02</a>
+              <a href="https://wa.me/261340000002" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> WhatsApp</a>
+              <a href="mailto:farafangana@radioravinala.mg"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4.5 6.5 12 13l7.5-6.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> farafangana@radioravinala.mg</a>
+              <span><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg> Antenne Farafangana</span>
+              <a href="https://facebook.com/RadioRavinalaFarafangana" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><circle cx="6" cy="12" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="5.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="18.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.8 16 6.3M8 13.2l8 4.5" stroke="currentColor" stroke-width="1.6"/></svg> facebook.com/RadioRavinalaFarafangana</a>
+            </div>
+          </details>
+        </div>
+        <p>Information et musique au rythme du Sud-Est malgache.</p>
+      </div>
+      <div class="antenna-card reveal">
+        <img class="antenna-photo" src="images/antennes/vohipeno.jpg" alt="Bureau de Radio Ravinala à Vohipeno">
+        
+        <div class="antenna-top">
+          <h3>Vohipeno</h3>
+          <div class="live-tag"><span class="dot"></span> En direct</div>
+        </div>
+        
+        <div class="freq-row">
+          <div class="freq-big">101.2 FM</div>
+          <details class="antenna-contact">
+            <summary>Contactez-nous</summary>
+            <div class="antenna-contact-body">
+              <a href="tel:+261340000003"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> +261 34 00 000 03</a>
+              <a href="https://wa.me/261340000003" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> WhatsApp</a>
+              <a href="mailto:vohipeno@radioravinala.mg"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4.5 6.5 12 13l7.5-6.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> vohipeno@radioravinala.mg</a>
+              <span><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg> Antenne Vohipeno</span>
+              <a href="https://facebook.com/RadioRavinalaVohipeno" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><circle cx="6" cy="12" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="5.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="18.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.8 16 6.3M8 13.2l8 4.5" stroke="currentColor" stroke-width="1.6"/></svg> facebook.com/RadioRavinalaVohipeno</a>
+            </div>
+          </details>
+        </div>
+        <p>Proximité et actualité locale pour toute la sous-région.</p>
+      </div>
+      <div class="antenna-card reveal">
+        <img class="antenna-photo" src="images/antennes/mananjary.jpg" alt="Bureau de Radio Ravinala à Mananjary">
+        
+        <div class="antenna-top">
+          <h3>Mananjary</h3>
+          <div class="live-tag"><span class="dot"></span> En direct</div>
+        </div>
+        
+        <div class="freq-row">
+          <div class="freq-big">95.0 FM</div>
+          <details class="antenna-contact">
+            <summary>Contactez-nous</summary>
+            <div class="antenna-contact-body">
+              <a href="tel:+261340000004"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> +261 34 00 000 04</a>
+              <a href="https://wa.me/261340000004" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> WhatsApp</a>
+              <a href="mailto:mananjary@radioravinala.mg"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4.5 6.5 12 13l7.5-6.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> mananjary@radioravinala.mg</a>
+              <span><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg> Antenne Mananjary</span>
+              <a href="https://facebook.com/RadioRavinalaMananjary" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><circle cx="6" cy="12" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="5.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="18.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.8 16 6.3M8 13.2l8 4.5" stroke="currentColor" stroke-width="1.6"/></svg> facebook.com/RadioRavinalaMananjary</a>
+            </div>
+          </details>
+        </div>
+        <p>Musique et vie communautaire au fil de la rivière Namorona.</p>
+      </div>
+      <div class="antenna-card coastal reveal">
+        <img class="antenna-photo" src="images/antennes/diego-suarez.jpg" alt="Bureau de Radio Ravinala à Diégo-Suarez">
+        
+        <div class="antenna-top">
+          <h3>Diégo-Suarez</h3>
+          <div class="live-tag"><span class="dot"></span> En direct</div>
+        </div>
+        
+        <div class="freq-row">
+          <div class="freq-big">95.0 FM</div>
+          <details class="antenna-contact">
+            <summary>Contactez-nous</summary>
+            <div class="antenna-contact-body">
+              <a href="tel:+261340000005"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> +261 34 00 000 05</a>
+              <a href="https://wa.me/261340000005" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> WhatsApp</a>
+              <a href="mailto:diego@radioravinala.mg"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4.5 6.5 12 13l7.5-6.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> diego@radioravinala.mg</a>
+              <span><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg> Antenne Diégo-Suarez</span>
+              <a href="https://facebook.com/RadioRavinalaDiego" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><circle cx="6" cy="12" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="5.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="18.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.8 16 6.3M8 13.2l8 4.5" stroke="currentColor" stroke-width="1.6"/></svg> facebook.com/RadioRavinalaDiego</a>
+            </div>
+          </details>
+        </div>
+        <p>La voix du Grand Nord, entre baie et montagnes.</p>
+      </div>
+      <div class="antenna-card coastal reveal">
+        <img class="antenna-photo" src="images/antennes/sainte-marie.jpg" alt="Bureau de Radio Ravinala à Sainte-Marie">
+        
+        <div class="antenna-top">
+          <h3>Sainte-Marie</h3>
+          <div class="live-tag"><span class="dot"></span> En direct</div>
+        </div>
+        
+        <div class="freq-row">
+          <div class="freq-big">97.4 FM</div>
+          <details class="antenna-contact">
+            <summary>Contactez-nous</summary>
+            <div class="antenna-contact-body">
+              <a href="tel:+261340000006"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> +261 34 00 000 06</a>
+              <a href="https://wa.me/261340000006" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> WhatsApp</a>
+              <a href="mailto:saintemarie@radioravinala.mg"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4.5 6.5 12 13l7.5-6.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg> saintemarie@radioravinala.mg</a>
+              <span><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg> Antenne Sainte-Marie</span>
+              <a href="https://facebook.com/RadioRavinalaSainteMarie" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><circle cx="6" cy="12" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="5.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="18.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.8 16 6.3M8 13.2l8 4.5" stroke="currentColor" stroke-width="1.6"/></svg> facebook.com/RadioRavinalaSainteMarie</a>
+            </div>
+          </details>
+        </div>
+        <p>L'île à l'écoute de l'océan, entre pêcheurs et voyageurs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="apropos" id="apropos">
+  <div class="wrap">
+    <div class="apropos-head reveal">
+      <div class="eyebrow" style="color:var(--teal);">À propos</div>
+      <h2>Notre histoire</h2>
+    </div>
+    <div class="apropos-grid">
+      <div class="apropos-text-col reveal">
+        <p class="apropos-text">Radio Ravinala est née à Manakara à la fin des années 1990, portée par l'envie de donner une voix radiophonique aux régions de la côte Est, trop souvent éloignées des grands médias nationaux. Partie d'une seule fréquence locale, la station s'est développée village après village, ville après ville, jusqu'à devenir un réseau de six antennes reliant la côte Est au Grand Nord.</p>
+        <p class="apropos-text">Aujourd'hui, Radio Ravinala reste fidèle à sa mission d'origine : informer, divertir et connecter les communautés malgaches, tout en s'ouvrant aux nouveaux usages — comme le dépôt d'annonces publicitaires en ligne, payables directement par Mobile Money.</p>
+        <p class="apropos-note">Textes et dates à personnaliser avec l'historique réel de la station.</p>
+      </div>
+      <div class="apropos-people">
+        <div class="person-card reveal">
+          <div class="person-photo-wrap">
+            <img class="person-photo" src="images/pdg.jpg" alt="Photo de Jolce Maminirina, PDG actuel de Radio Ravinala">
+            <span class="person-tag">PDG actuel</span>
+          </div>
+          <div class="person-info">
+            <div class="person-name">Jolce Maminirina</div>
+            <div class="person-role">À la tête du réseau depuis 20XX</div>
+          </div>
+        </div>
+        <div class="person-card reveal">
+          <div class="person-photo-wrap person-photo-wrap--placeholder">
+            <svg viewBox="0 0 24 24" fill="none" class="person-placeholder-icon"><path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5Zm0 2c-3.87 0-9 1.94-9 5.8V22h18v-2.2c0-3.86-5.13-5.8-9-5.8Z" fill="currentColor"/></svg>
+            <span class="person-tag">Fondateur — 1998</span>
+          </div>
+          <div class="person-info">
+            <div class="person-name">Nom du fondateur</div>
+            <div class="person-role">A lancé la première fréquence à Manakara</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="service" id="annonce">
+  <div class="wrap service-grid">
+    <div>
+      <div class="leaf-badge">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 21C12 21 5 16 5 9.5C5 5.9 8.1 3 12 3C15.9 3 19 5.9 19 9.5C19 16 12 21 12 21Z" fill="#F0A63A"/></svg>
+      </div>
+      <h2>Notre service publicitaire en ligne</h2>
+      <p class="sub">Commandez vos annonces et publicités depuis votre mobile, sans vous déplacer. Diffusées sur l'antenne de votre choix, en moins de 24h.</p>
+      <a href="#tarifs" class="btn-ghost" style="display:inline-block; margin-top:24px; border-color:var(--amber); color:var(--cream-light);">Voir les tarifs</a>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-num">01</div>
+        <div class="step-body">
+          <h3>Remplissez le formulaire</h3>
+          <p>Décrivez votre annonce, choisissez l'antenne régionale et la date de diffusion souhaitée.</p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">02</div>
+        <div class="step-body">
+          <h3>Validez par Mobile Money</h3>
+          <p>Réglez en toute sécurité via Mvola, Orange Money ou Airtel Money, directement depuis votre téléphone.</p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">03</div>
+        <div class="step-body">
+          <h3>Diffusion immédiate</h3>
+          <p>Votre message part en ondes dès validation, avec une confirmation SMS à chaque passage.</p>
+        </div>
+      </div>
+    </div>
+
+    
+  </div>
+</section>
+
+<section class="stats" id="stats">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="stat-number">1998</div>
+        <div class="stat-label">Année de création</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-number">6</div>
+        <div class="stat-label">Antennes régionales</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-number">XXX XXX</div>
+        <div class="stat-label">Auditeurs quotidiens estimés</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-number">24h</div>
+        <div class="stat-label">Délai moyen de diffusion</div>
+      </div>
+    </div>
+    <p class="stats-note">Chiffres à personnaliser avec les données réelles du réseau.</p>
+  </div>
+</section>
+
+<section class="tarifs" id="tarifs">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Tarifs</div>
+      <h2>Un format pour chaque budget</h2>
+      <p>Tous les tarifs sont valables sur l'ensemble de nos six antennes régionales, paiement en Ariary via Mobile Money.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card reveal">
+        <div class="plan-name">Mention en direct</div>
+        <div class="plan-desc">Une annonce lue à l'antenne par nos animateurs.</div>
+        <div class="price">10 000 Ar <span>/ passage</span></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Lecture par un animateur</li>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>1 antenne au choix</li>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Diffusion sous 24h</li>
+        </ul>
+        <a href="#annonce" class="btn-ghost open-annonce-modal" data-plan="mention">Choisir ce format</a>
+      </div>
+      <div class="price-card featured reveal">
+        <div class="plan-name">Spot audio 30s</div>
+        <div class="plan-desc">Votre message enregistré, diffusé aux heures de forte écoute.</div>
+        <div class="price">15 000 Ar <span>/ diffusion</span></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Enregistrement studio inclus</li>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Créneaux prime time</li>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>1 antenne au choix</li>
+        </ul>
+        <a href="#annonce" class="cta-btn open-annonce-modal" style="display:block;" data-plan="spot">Choisir ce format</a>
+      </div>
+      <div class="price-card reveal">
+        <div class="plan-name">Pack semaine</div>
+        <div class="plan-desc">7 diffusions par jour, pendant 7 jours, sur l'antenne de votre choix.</div>
+        <div class="price">350 000 Ar <span>/ semaine</span></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>49 passages garantis</li>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Rapport de diffusion par SMS</li>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Tarif dégressif multi-antennes</li>
+        </ul>
+        <a href="#annonce" class="btn-ghost open-annonce-modal" data-plan="pack">Choisir ce format</a>
+      </div>
+      <div class="price-card reveal">
+        <div class="plan-name">Pack mois</div>
+        <div class="plan-desc">Diffusion quotidienne pendant 30 jours, pour une présence continue à l'antenne.</div>
+        <div class="price">1 200 000 Ar <span>/ mois</span></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>210 passages garantis</li>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Rapport de diffusion hebdomadaire</li>
+          <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>Meilleur tarif dégressif multi-antennes</li>
+        </ul>
+        <a href="#annonce" class="btn-ghost open-annonce-modal" data-plan="mois">Choisir ce format</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="color:var(--amber-dark);">FAQ</div>
+      <h2>Les questions des annonceurs</h2>
+      <p>Tout ce qu'il faut savoir avant de déposer votre annonce.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item reveal" open>
+        <summary>Comment se passe le paiement par Mobile Money ?</summary>
+        <p>Une fois votre formulaire envoyé, nous vous recontactons par SMS avec les instructions pour régler via Mvola, Orange Money ou Airtel Money. Votre annonce est programmée dès que le paiement est confirmé.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Combien de temps avant que mon annonce soit diffusée ?</summary>
+        <p>Pour une mention en direct ou un spot audio, la diffusion démarre généralement sous 24h après validation du paiement. Pour les packs semaine et mois, la diffusion commence à la date de début que vous choisissez dans le formulaire.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Puis-je choisir plusieurs antennes pour la même annonce ?</summary>
+        <p>Le formulaire permet de sélectionner une antenne par demande. Pour diffuser sur plusieurs antennes régionales, il suffit de déposer une demande par antenne — contactez-nous si vous préférez qu'on s'en occupe pour vous.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Quels formats de fichiers puis-je envoyer pour mon spot ?</summary>
+        <p>Vous pouvez joindre un fichier image, audio ou PDF directement dans le formulaire de dépôt d'annonce, jusqu'à 10 Mo. Si votre spot n'est pas encore enregistré, notre studio peut aussi s'en charger pour vous.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Puis-je annuler ou modifier une annonce après l'avoir envoyée ?</summary>
+        <p>Oui, tant que la diffusion n'a pas commencé. Il suffit de nous contacter par téléphone ou par email avec vos coordonnées de demande pour ajuster le texte, la date ou l'antenne choisie.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Que faire si je ne reçois pas de SMS de confirmation ?</summary>
+        <p>Vérifiez d'abord que le numéro renseigné dans le formulaire est correct. Si rien n'arrive après quelques heures, contactez-nous directement — nous retrouverons votre demande et finaliserons le paiement avec vous.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="color:var(--forest);">Contact</div>
+      <h2>Une question ? Contactez-nous</h2>
+      <p>Pour toute demande d'information, de partenariat ou pour organiser votre campagne d'annonces, notre équipe vous répond directement.</p>
+    </div>
+    <div class="contact-grid">
+      <a href="tel:+261340000000" class="contact-card reveal">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="contact-label">Téléphone</div>
+        <div class="contact-value">+261 34 00 000 00</div>
+      </a>
+      <a href="mailto:contact@radioravinala.mg" class="contact-card reveal">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4.5 6.5 12 13l7.5-6.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="contact-label">Email</div>
+        <div class="contact-value">contact@radioravinala.mg</div>
+      </a>
+      <div class="contact-card contact-card--static reveal">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg>
+        </div>
+        <div class="contact-label">Adresse</div>
+        <div class="contact-value">Siège — Manakara, Madagascar</div>
+      </div>
+      <div class="contact-card contact-card--static reveal">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="6" cy="12" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="5.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="18.5" r="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.8 16 6.3M8 13.2l8 4.5" stroke="currentColor" stroke-width="1.6"/></svg>
+        </div>
+        <div class="contact-label">Réseaux sociaux</div>
+        <div class="contact-social">
+          <a href="#" aria-label="Radio Ravinala sur Facebook">Facebook</a>
+          <a href="#" aria-label="Écrire sur WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <p class="contact-note">Coordonnées à personnaliser avec les informations réelles de Radio Ravinala.</p>
+  </div>
+</section>
+
+<section class="footer-cta">
+  <div class="wrap">
+    <h2>Votre annonce peut être en ondes avant ce soir.</h2>
+    <p>Remplissez le formulaire, payez depuis votre téléphone, c'est diffusé.</p>
+    <a href="#annonce" class="cta-btn open-annonce-modal">Déposer une annonce</a>
+    <div class="money-tags">
+      <span>Mvola</span>
+      <span>Orange Money</span>
+      <span>Airtel Money</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="images/radio-ravinala-logo.jpg" alt="Radio Ravinala Manakara" class="logo-mark">
+          <span class="logo-text"><b>RADIO</b>RAVINALA</span>
+        </div>
+        <p>La radio des régions malgaches — six antennes, une seule voix pour informer, divertir et connecter.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Nos antennes</h4>
+        <a href="#antennes">Manakara 94.6</a>
+        <a href="#antennes">Farafangana 97.6</a>
+        <a href="#antennes">Vohipeno 101.2</a>
+        <a href="#antennes">Mananjary 95.0</a>
+        <a href="#antennes">Diégo-Suarez 95.0</a>
+        <a href="#antennes">Sainte-Marie 97.4</a>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="#annonce" class="open-annonce-modal">Déposer une annonce</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Radio Ravinala. Tous droits réservés.</span>
+      <span>by AVOLAZA Services</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="adModalOverlay" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="adModalTitle">
+    <button type="button" class="modal-close" id="adModalClose" aria-label="Fermer le formulaire">&times;</button>
+
+    <form class="ad-form" id="adForm">
+      <div class="form-head">
+        <h3 id="adModalTitle">Votre demande d'annonce</h3>
+        <p>Remplissez ce formulaire — nous vous recontactons par SMS pour valider le paiement Mobile Money.</p>
+      </div>
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="fName">Nom complet</label>
+          <input type="text" id="fName" name="nom" required placeholder="Ex : Rakoto Jean">
+        </div>
+        <div class="form-field">
+          <label for="fPhone">Téléphone (Mobile Money)</label>
+          <input type="tel" id="fPhone" name="telephone" required placeholder="034 00 000 00">
+        </div>
+        <div class="form-field">
+          <label for="fAntenne">Antenne</label>
+          <select id="fAntenne" name="antenne" required>
+            <option value="" disabled selected>Choisir une antenne</option>
+            <option>Manakara — 94.6 FM</option>
+            <option>Farafangana — 97.6 FM</option>
+            <option>Vohipeno — 101.2 FM</option>
+            <option>Mananjary — 95.0 FM</option>
+            <option>Diégo-Suarez — 95.0 FM</option>
+            <option>Sainte-Marie — 97.4 FM</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="fFormat">Format</label>
+          <select id="fFormat" name="format" required>
+            <option value="" disabled selected>Choisir un format</option>
+            <option value="mention">Mention en direct — 10 000 Ar</option>
+            <option value="spot">Spot audio 30s — 15 000 Ar</option>
+            <option value="pack">Pack semaine — 350 000 Ar</option>
+            <option value="mois">Pack mois — 1 200 000 Ar</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="fDateDebut">Début de diffusion</label>
+          <input type="date" id="fDateDebut" name="date_debut" required>
+        </div>
+        <div class="form-field">
+          <label for="fDateFin">Fin de diffusion</label>
+          <input type="date" id="fDateFin" name="date_fin" required>
+        </div>
+        <div class="form-field span-2">
+          <label for="fMessage">Texte de votre annonce</label>
+          <textarea id="fMessage" name="message" rows="4" required placeholder="Décrivez votre annonce ici..."></textarea>
+        </div>
+        <div class="form-field span-2">
+          <label for="fFichier">Fichier de l'annonce (image, audio ou PDF — optionnel)</label>
+          <input type="file" id="fFichier" name="fichier" accept="image/*,audio/*,.pdf,application/pdf">
+          <span class="field-hint">Vous pouvez joindre un visuel, un spot déjà enregistré ou un document PDF. 10 Mo max.</span>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button type="submit" class="cta-btn">Envoyer ma demande</button>
+        <span class="form-note">Diffusion sous 24h après validation du paiement.</span>
+      </div>
+    </form>
+
+    <div class="form-success" id="formSuccess" hidden>
+      <svg viewBox="0 0 24 24" fill="none"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z" fill="currentColor"/></svg>
+      <h3>Demande envoyée !</h3>
+      <p id="formSuccessText"></p>
+      <button type="button" class="btn-ghost" id="formResetBtn">Faire une autre demande</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
